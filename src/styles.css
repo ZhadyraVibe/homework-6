@@ -1,0 +1,45 @@
+* { box-sizing: border-box }
+body { margin: auto; padding: 0 5% 50px; max-width: 1100px; background: #151522; color: #fff9ef; font: 16px "Segoe UI", sans-serif; color-scheme: dark }
+header, button, h2, li, i, .banner, .toolbar, .search { display: flex; align-items: center }
+header { font-size: 23px; font-weight: 750; gap: 10px; padding: 25px 0 }
+header svg { color: #ffc75d }
+.banner { background: #ffc75d; color: #221b32; padding: 0 5%; border-radius: 22px; height: 166px; justify-content: space-between; overflow: hidden }
+h1 { font-size: clamp(35px, 5vw, 59px); line-height: 1.04; letter-spacing: -.05em }
+img { width: 34%; height: 100% }
+form { background: #242436; padding: 24px; border-radius: 18px; margin: 22px 0 36px }
+fieldset { border: none; margin: 0; padding: 0; display: grid; grid-template-columns: 2fr 1.2fr auto; gap: 16px; align-items: end; min-width: 0 }
+label { font-size: 14px; font-weight: 600; min-width: 0 }
+label input, select { margin-top: 9px }
+input, select, button { padding: 0 14px; height: 48px; border: 1px solid #49495d; border-radius: 11px; background: #191927; color: #fff; font: 16px "Segoe UI", sans-serif; width: 100%; min-width: 0 }
+::placeholder { color: #aaa9be }
+button { font-weight: 700; background: #ffc75d; color: #231f2b; border: 0; gap: 7px; justify-content: center; padding: 0 23px; cursor: pointer }
+button:hover { background: #ffdb98 }
+button:disabled { opacity: .6 }
+:focus-visible { outline: 2px solid #ffcc73; outline-offset: 2px }
+h2 { font-size: 26px; margin: 0; gap: 14px }
+span { color: #ffc75d; background: #392f29; padding: 4px 11px; border-radius: 20px; font-size: 15px }
+.toolbar { justify-content: space-between; gap: 15px }
+.search { position: relative; width: 38% }
+.search svg { position: absolute; left: 13px; color: #b6b5c8 }
+.search input { padding-left: 40px; height: 41px }
+ul { margin: 20px 0; padding: 0 }
+li { background: #242436; padding: 15px 20px; margin-bottom: 10px; border-radius: 15px; gap: 16px }
+i { background: #ffca67; color: #1c1b28; border-radius: 11px; justify-content: center; width: 44px; height: 44px; flex: none }
+.tone1 { background: #adb0ff }
+.tone2 { background: #85e1ce }
+strong { font-size: 19px; overflow-wrap: anywhere }
+small { font-size: 14px; color: #dad9e6; background: #353548; padding: 6px 13px; border-radius: 30px; margin-left: auto; overflow-wrap: anywhere; max-width: 45% }
+p { border: 1px dashed #55556d; padding: 34px 20px; border-radius: 14px; text-align: center; color: #cdccdf }
+[role=alert] { margin-top: 16px; color: #ffada1 }
+[role=alert] button { margin-top: 15px; width: auto }
+@media (max-width: 680px) {
+  header { padding: 17px 0 }
+  .banner { height: 130px }
+  img { width: 42% }
+  form { padding: 18px; margin: 16px 0 24px }
+  fieldset { grid-template-columns: 1fr }
+  .toolbar { flex-direction: column; align-items: stretch }
+  .search { width: 100% }
+  li { padding: 13px; gap: 10px; flex-wrap: wrap }
+  strong { font-size: 17px; flex: 1 0 50% }
+}
