@@ -18,8 +18,11 @@ export function MovieList({ movies, total, query, onQuery }: Props) {
           value={query} onChange={e => onQuery(e.target.value)} />
       </div>
     </div>
-    {total === 0 && <p>Список пуст</p>}
-    {total > 0 && !movies.length && <p>Нет совпадений. Попробуйте другое название.</p>}
+    {total === 0 && <p>Здесь пока нет ни одного фильма. Добавьте первый, чтобы не забыть, что хотели посмотреть!</p>}
+    {total > 0 && !movies.length && <div>
+      <p>По вашему запросу фильмов не нашлось. Попробуйте изменить название или сбросить фильтры.</p>
+      <button className="reset" type="button" onClick={() => onQuery('')}>Сбросить фильтры</button>
+    </div>}
     <ul>{movies.map(movie =>
       <li key={movie.id}>
         <i className={'tone' + movie.id % 3}><Film size={22} /></i>

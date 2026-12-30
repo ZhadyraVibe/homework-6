@@ -29,6 +29,7 @@ i { background: #ffca67; color: #1c1b28; border-radius: 11px; justify-content: c
 .tone2 { background: #85e1ce }
 strong { font-size: 19px; overflow-wrap: anywhere }
 small { font-size: 14px; color: #dad9e6; background: #353548; padding: 6px 13px; border-radius: 30px; margin-left: auto; overflow-wrap: anywhere; max-width: 45% }
+.reset { width: auto; margin: 0 auto }
 p { border: 1px dashed #55556d; padding: 34px 20px; border-radius: 14px; text-align: center; color: #cdccdf }
 [role=alert] { margin-top: 16px; color: #ffada1 }
 [role=alert] button { margin-top: 15px; width: auto }
